@@ -6,7 +6,14 @@ A college team project: an interactive Power BI dashboard that turns raw monthly
 
 ## Project Overview
 
-Team of 4 (final-year B.Tech project). **My role: team leader, analyst and dashboard developer.**
+Final-year college mini project, built by a team of four (me and three classmates).
+
+**My role: team lead, analyst and dashboard developer.**
+
+- Led the team and coordinated with our faculty
+- Developed the Power BI dashboard
+- Carried out the analysis
+- Oversaw the project documentation
 
 The attendance data came as separate monthly Excel sheets, with one row per employee and one column per day, filled with status codes (P, WFH, SL, PL, WO and so on). We cleaned and combined the sheets into one table and built a dashboard HR could use to track attendance without opening the spreadsheets.
 
